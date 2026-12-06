@@ -1,0 +1,41 @@
+import React from 'react';
+import {
+  LayoutDashboard,
+  Package,
+  FolderTree,
+  Layers,
+  Boxes,
+  ShoppingCart,
+  Users,
+  UserCog,
+  CreditCard,
+  FileText,
+  Truck,
+  RotateCcw,
+  Tag,
+  BarChart3,
+  Globe,
+  Bell,
+  Settings,
+} from 'lucide-react';
+import { SidebarLinkItem } from '../../components/DashboardLayout';
+
+export const ADMIN_SIDEBAR_LINKS: SidebarLinkItem[] = [
+  { to: '/admin/dashboard', label: 'Dashboard', icon: <LayoutDashboard className="w-4 h-4" /> },
+  { to: '/admin/products', label: 'Products', icon: <Package className="w-4 h-4" /> },
+  { to: '/admin/categories', label: 'Categories', icon: <FolderTree className="w-4 h-4" /> },
+  { to: '/admin/collections', label: 'Collections', icon: <Layers className="w-4 h-4" /> },
+  { to: '/admin/inventory', label: 'Inventory', icon: <Boxes className="w-4 h-4" /> },
+  { to: '/admin/orders', label: 'Orders', icon: <ShoppingCart className="w-4 h-4" /> },
+  { to: '/admin/customers', label: 'Customers', icon: <Users className="w-4 h-4" /> },
+  { to: '/admin/employees', label: 'Employees', icon: <UserCog className="w-4 h-4" /> },
+  { to: '/admin/payments', label: 'Payments', icon: <CreditCard className="w-4 h-4" /> },
+  { to: '/admin/invoices', label: 'Invoices', icon: <FileText className="w-4 h-4" /> },
+  { to: '/admin/shipping', label: 'Shipping', icon: <Truck className="w-4 h-4" /> },
+  { to: '/admin/returns', label: 'Returns & Refunds', icon: <RotateCcw className="w-4 h-4" /> },
+  { to: '/admin/coupons', label: 'Discounts & Coupons', icon: <Tag className="w-4 h-4" /> },
+  { to: '/admin/reports', label: 'Reports', icon: <BarChart3 className="w-4 h-4" /> },
+  { to: '/admin/website', label: 'Website Management', icon: <Globe className="w-4 h-4" /> },
+  { to: '/admin/notifications', label: 'Notifications', icon: <Bell className="w-4 h-4" /> },
+  { to: '/admin/settings', label: 'Settings', icon: <Settings className="w-4 h-4" /> },
+];

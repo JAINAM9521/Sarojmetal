@@ -1,0 +1,1934 @@
+# MASTER DEVELOPMENT PROMPT — MAAHAVIRA GOLD BY SAROJ METAL
+
+## 1. ROLE AND RESPONSIBILITY
+
+Act as an expert senior full-stack developer, UI/UX designer, e-commerce architect, product designer, brand strategist, and quality assurance engineer.
+
+Your responsibility is to design and build a complete, premium, modern, fully responsive, interactive e-commerce website demo for an Indian stainless steel and premium metal kitchenware business.
+
+Do not simply provide a development plan, wireframe, explanation, or static landing page.
+
+Generate the actual working application with complete source code, reusable components, functional navigation, realistic business workflows, product catalogue integration, and three interconnected role-based panels.
+
+Build the entire application in one project.
+
+## 2. BUSINESS AND BRAND INFORMATION
+
+Company Name: Saroj Metal
+
+Brand Name: Maahavira Gold
+
+Website Branding: Maahavira Gold by Saroj Metal
+
+Business Location: Mumbai, India
+
+Business Model: B2C retail e-commerce
+
+Currency: Indian Rupees (INR / ₹)
+
+Industry:
+
+- Stainless steel kitchenware
+- Premium metal utensils
+- Gold PVD kitchenware
+- Designer canisters
+- Dining and serving products
+- Stainless steel storage products
+- Premium dinner sets
+- Traditional Indian kitchenware
+- Premium gifting products
+
+Target customers:
+
+- Indian households
+- Retail customers
+- Premium kitchenware buyers
+- Home and lifestyle customers
+- Gift shoppers
+- Customers looking for designer stainless steel products
+
+The website must communicate elegance, craftsmanship, durability, sophistication, trust, and premium quality.
+
+Do not invent company history, certifications, customer counts, awards, manufacturing claims, contact details, or business achievements.
+
+## 3. ATTACHED FILES — MANDATORY SOURCE MATERIAL
+
+I am providing the following original business assets:
+
+1. Original Maahavira Gold brand logo image.
+2. Saroj Metal Leaflet.pdf — the complete product catalogue.
+
+Treat these files as the primary source of truth for branding, product information, product names, specifications, product codes, and photographs.
+
+### Logo requirements
+
+- Use the original uploaded Maahavira Gold logo.
+- Preserve the original typography, colours, proportions, and design.
+- Do not generate a replacement logo.
+- Do not redesign the logo.
+- Do not substitute the logo with plain text.
+- Do not stretch or distort the logo.
+- Use the logo in the header, footer, login screens, dashboard branding, and invoice preview.
+- Display Saroj Metal as the parent company.
+- If possible, extract the original Saroj Metal logo from the supplied catalogue.
+- Use a clean asset crop when necessary without changing the original logo artwork.
+
+### Product catalogue requirements
+
+Analyze both pages of Saroj Metal Leaflet.pdf visually and extract every product entry.
+
+The catalogue contains 43 product entries across two pages.
+
+Extract:
+
+- Product code
+- Product name
+- Product category
+- Original product photograph
+- Material, where specified
+- Gauge, where specified
+- Capacity
+- Diameter
+- Height
+- Weight, where specified
+- Finish
+- Design
+- Number of pieces
+- Available sizes
+- Available variants
+- Set configurations
+- Other explicitly provided specifications
+
+Do not invent technical specifications that are not mentioned in the catalogue.
+
+Do not assume that all products have the same material grade, gauge, capacity, or finish.
+
+Preserve approximate measurements as approximate.
+
+If catalogue text is unclear, mark the field for manual verification instead of guessing.
+
+### Product image requirements
+
+- Use actual product images from the uploaded PDF.
+- Extract or crop individual product photographs where technically possible.
+- Associate every photograph with the correct product code.
+- Preserve original product shape, colour, finish, design, and number of pieces.
+- Do not generate artificial replacements for real product photographs.
+- Do not replace original products with unrelated stock images.
+- Do not modify product designs.
+- Do not change the number of glasses, bowls, plates, spoons, or other components in a set.
+- Maintain consistent image aspect ratios.
+- Use object-fit: contain for catalogue product images.
+- Do not crop out essential product components.
+- Prefer clean white or ivory product backgrounds.
+- If the environment cannot extract images from the PDF, use clearly labelled placeholders associated with the correct product codes and provide an asset mapping for manual replacement.
+
+Never pretend that a generated or placeholder image is an original product photograph.
+
+## 4. COMPLETE PRODUCT CATALOGUE
+
+Use the following product list as a cross-check against the uploaded catalogue.
+
+### Canisters
+
+- SM 01 — Shanai Canister Blue
+- SM 02 — Shanai Canister White
+- SM 03 — Shanai Canister Green
+- SM 04 — Divine Sober Canister
+- SM 05 — 3D TCS Canister
+- SM 06 — Black Copper Canister
+- SM 07 — 3D Sober Gold PVD Canister
+- SM 08 — 3D Iconic Peacock Canister
+- SM 09 — Tesla 3D Iconic Canister
+- SM 10 — Tesla Orange Canister
+- SM 11 — Tesla Aqua Blue Canister
+- SM 12 — Tesla Pista Canister
+- SM 13 — Gold PVD TCS Canister
+- SM 14 — Prisma Canister
+
+### Ghee Pots
+
+- SM 31 — Gold PVD Hammered Ghee Pot
+- SM 32 — Steel Hammered Ghee Pot
+- SM 33 — Sartaj Ghee Pot (Gold PVD)
+
+### Lota Collection
+
+- SM 41 — Satari Copper Lota
+- SM 42 — Satari Silver Lota
+- SM 43 — Satari Gold Lota
+
+### Serving and Traditional Sets
+
+- SM 61 — Amrit Hammered Glass Set
+- SM 62 — Amrit Hammered Loti Set
+- SM 63 — Jelly Lazer Sets
+- SM 64 — Rajwadi Hammer Set
+
+### Thali Sets
+
+- SM 71 — Gold Hammered Thali Set
+- SM 72 — Gold Plain Thali Set
+- SM 73 — Rose Gold Hammered Thali Set
+- SM 74 — Rajwadi Plain Gold Thali Set
+
+### Dinner Sets
+
+- SM 75 — Dazzle Dinner Set (Gold)
+- SM 76 — Copper Hammered Dinner Set
+- SM 77 — Gold Hammered Dinner Set
+- SM 78 — Gold Deep Square Dinner Set
+- SM 79 — Square Gold Dinner Set
+- SM 80 — Square Gold Dinner Set
+- SM 81 — Square Silver Dinner Set
+
+### Glass Collection
+
+- SM 91 — Hammered Spice Glass
+- SM 92 — Plain Square Glass Set
+- SM 93 — Lotus Hammered Glass
+
+### Donga Sets
+
+- SM 101 — SQ. Donga Set (Gold)
+- SM 102 — SQ. Donga Set (S.S.)
+
+### Coffee Collection
+
+- SM 103 — Coffee Dabra
+
+### Handi and Bowl Collection
+
+- SM 111 — Hammered Handi (Gold)
+- SM 112 — Dessert Bowl Set
+
+Keep SM 79 and SM 80 as separate products because they have different product codes and set configurations.
+
+Verify all product spellings and specifications against the original catalogue.
+
+Examples of catalogue specifications:
+
+- SM 01, SM 02 and SM 03: 18G, 350 ml, 450 ml and 650 ml approximately.
+- SM 10, SM 11 and SM 12: Diameter 8 cm, height 12.4 cm, capacity approximately 500 ml, with spoon.
+- SM 31 and SM 32: Approximately 250 ml.
+- SM 33: Approximately 220 ml.
+- SM 41, SM 42 and SM 43: Approximately 250 ml.
+- SM 61 and SM 62: 18G, Gold PVD, 7-piece sets.
+- SM 77: 18G, 6-piece set.
+- SM 79: 16G, 6-piece set.
+- SM 80 and SM 81: 16G, 9-piece sets.
+- SM 101 and SM 102: 16G, 500 ml, 750 ml and 1000 ml, 3-piece sets.
+
+The original catalogue takes precedence over this cross-check list.
+
+### Pricing and inventory
+
+Actual product prices and stock quantities have not been provided.
+
+For demonstration purposes:
+
+- Assign realistic sample prices in INR.
+- Assign sample stock quantities.
+- Clearly identify all prices and inventory values as demonstration data.
+- Make every product price editable from the Admin Panel.
+- Display prices publicly without requiring customer login.
+- Support separate prices for product variants.
+- Do not represent sample prices as official Saroj Metal prices.
+
+## 5. PROJECT SCOPE AND BUDGET
+
+Production development budget: ₹12,000.
+
+Additional annual infrastructure budget target: ₹5,000.
+
+This application is currently a design and functionality demonstration.
+
+The demo should include all planned Phase 1 modules, with simplified implementations where appropriate.
+
+Avoid unnecessary enterprise architecture, expensive APIs, paid plugins, and services requiring subscriptions.
+
+The application should be structured so that a real database, authentication system, payment gateway, and production backend can be integrated later.
+
+Do not claim that the demo is production-ready.
+
+## 6. APPLICATION ARCHITECTURE
+
+Create exactly three interconnected role-based panels:
+
+1. Customer / User Panel
+2. Admin / Owner Panel
+3. Employee Panel
+
+The public storefront is part of the customer experience and must not be treated as a fourth panel.
+
+All three panels must use a common shared data layer.
+
+For example:
+
+- A product added by the admin must appear in the storefront.
+- A product price updated by the admin must update on the customer website.
+- An order placed by a customer must appear in the Admin and Employee panels.
+- An employee stock update must reflect on the storefront.
+- An employee order status update must appear in the customer's order tracking.
+- Admin-approved returns must appear in the customer's return history.
+
+Use shared application state and persistent demo data.
+
+## 7. TECHNOLOGY STACK
+
+Preferred demonstration stack:
+
+- React.js
+- JavaScript and JSX
+- Vite
+- React Router
+- CSS Modules
+- Global CSS variables
+- Lucide React icons
+- Framer Motion
+- Recharts
+- React Context API
+- LocalStorage for persistent demonstration data
+
+Do not use TypeScript or Tailwind CSS unless the preview environment makes them unavoidable.
+
+Keep the application compatible with the Google AI Studio preview environment.
+
+Do not require:
+
+- Real database credentials
+- Firebase configuration
+- Paid API keys
+- Live payment gateway credentials
+- External backend setup
+- Gemini API calls for ordinary shopping functionality
+
+Create reusable components and a clean, modular folder structure.
+
+Separate mock data, services, components, pages, layouts, utilities, and styles.
+
+## 8. VISUAL DESIGN SYSTEM
+
+Create an original luxury e-commerce design inspired by the quality of premium home, dining, and lifestyle brands.
+
+Do not copy another brand's website.
+
+### Colour palette
+
+- Primary Brand Red: #E50012
+- Premium Gold: #C9A34E
+- Deep Gold: #A38139
+- Ivory Background: #FAF8F3
+- White: #FFFFFF
+- Charcoal: #171717
+- Secondary Text: #737373
+- Border: #E8E4DC
+- Success: #15803D
+- Warning: #D97706
+- Error: #DC2626
+
+Use red strategically for primary actions and brand recognition.
+
+Use gold for luxury accents, decorative details, selected elements, and premium highlights.
+
+Use ivory and white for spacious backgrounds.
+
+Avoid excessive use of red or gold across large surfaces.
+
+### Typography
+
+Storefront headings:
+
+- Playfair Display or Cormorant Garamond
+
+Storefront body:
+
+- Inter or Manrope
+
+Admin and Employee dashboards:
+
+- Inter
+
+Use elegant editorial typography with a clear hierarchy.
+
+### Design principles
+
+- Premium visual storytelling
+- Sophisticated editorial layouts
+- Generous whitespace
+- Consistent spacing
+- High-quality product presentation
+- Subtle shadows
+- Refined borders
+- Professional dashboard design
+- Clear visual hierarchy
+- Accessible contrast
+- Consistent buttons and form controls
+- Responsive grid systems
+
+Avoid:
+
+- Generic AI-generated landing page appearance
+- Excessive gradients
+- Excessive glassmorphism
+- Neon colours
+- Oversized rounded cards
+- Unnecessary animations
+- Random decorative elements
+- Crowded interfaces
+- Emoji-based navigation icons
+
+## 9. CUSTOMER STOREFRONT — HOMEPAGE
+
+Create a premium, conversion-focused homepage.
+
+### Section A: Announcement Bar
+
+Create a slim announcement bar displaying brand-related messages.
+
+Examples:
+
+- Discover Our Signature Collections
+- Premium Kitchenware for Every Home
+- Elegance in Every Detail
+
+Do not invent free-shipping offers or promotional discounts as official business policies.
+
+### Section B: Header and Navigation
+
+Include:
+
+- Original Maahavira Gold logo
+- Saroj Metal parent-brand identification
+- Home
+- Shop
+- Collections
+- New Arrivals
+- About Us
+- Contact Us
+- Search
+- Customer account
+- Wishlist
+- Shopping cart
+
+Add:
+
+- Sticky navigation
+- Desktop mega menu
+- Mobile hamburger menu
+- Search overlay
+- Cart item count
+- Wishlist item count
+- Responsive navigation drawer
+
+### Section C: Premium Hero
+
+Create a cinematic, editorial-style hero section featuring actual products from the catalogue.
+
+Suggested headline:
+
+“Crafted in Metal. Designed for Life.”
+
+Supporting text:
+
+Discover a refined collection of designer stainless steel kitchenware and elegant dining essentials.
+
+Primary CTA: Explore Collection
+
+Secondary CTA: View Catalogue
+
+Create three functional hero slides:
+
+1. Signature Canister Collection
+2. Gold PVD Dining Collection
+3. Premium Serving Collection
+
+Use subtle transitions and manual navigation controls.
+
+Do not generate fake product imagery for the hero. Compose available catalogue assets into a premium visual arrangement.
+
+### Section D: Shop by Category
+
+Display visually attractive category cards:
+
+- Canisters
+- Ghee Pots
+- Lota
+- Glass and Serving Sets
+- Thali Sets
+- Dinner Sets
+- Glass Collection
+- Handi and Bowls
+- Donga Sets
+- Coffee Dabra
+
+Each category card must navigate to its filtered product listing.
+
+### Section E: Featured Products
+
+Create a responsive product grid featuring actual catalogue products.
+
+Each product card must contain:
+
+- Original product photograph
+- Product name
+- Product code
+- Price in INR
+- Available variants
+- Availability
+- Wishlist button
+- Quick-view button
+- Add-to-cart button
+
+Use a product image hover effect and subtle card transitions.
+
+### Section F: Signature Collections
+
+Create premium editorial collection sections for:
+
+- Designer Canisters
+- Gold PVD Collection
+- Traditional Dining Collection
+- Hammered Collection
+- Silver Finish Collection
+
+Use actual products associated with each collection.
+
+### Section G: New Arrivals
+
+Create a functional new-arrivals section using demo product flags controlled by the admin.
+
+### Section H: Brand Story
+
+Create a sophisticated brand introduction for Maahavira Gold by Saroj Metal.
+
+Use neutral, factual language describing the product range.
+
+Do not invent the founding year, manufacturing history, or company achievements.
+
+### Section I: Catalogue Showcase
+
+Include:
+
+- Catalogue cover or preview
+- View catalogue button
+- Download catalogue button
+
+Use the original uploaded PDF.
+
+If the PDF is unavailable as a runtime asset, clearly indicate that it needs to be added to the public assets folder.
+
+### Section J: Customer Support
+
+Include:
+
+- Frequently asked questions
+- Contact support
+- WhatsApp enquiry button
+- Basic rule-based support chatbot
+
+Use configurable placeholders for contact details.
+
+### Section K: Footer
+
+Include:
+
+- Original brand logo
+- Brand description
+- Shop links
+- Product categories
+- Customer support
+- Contact information
+- Privacy Policy
+- Terms and Conditions
+- Shipping Policy
+- Return and Refund Policy
+- Social media icons
+- Copyright notice
+- Accepted payment method indicators marked as demonstration where appropriate
+
+## 10. SHOP AND PRODUCT LISTING PAGE
+
+Create a complete product catalogue browsing experience.
+
+Include:
+
+- Breadcrumb navigation
+- Category heading
+- Product count
+- Search bar
+- Grid and list view
+- Responsive product grid
+- Filter sidebar
+- Mobile filter drawer
+- Sorting dropdown
+- Pagination or load-more functionality
+- Clear all filters
+- Empty search state
+
+Filters:
+
+- Product category
+- Price range
+- Product finish
+- Gauge
+- Capacity
+- Size
+- Number of pieces
+- Availability
+
+Only display applicable filters and values supported by the product data.
+
+Sorting options:
+
+- Featured
+- Price: Low to High
+- Price: High to Low
+- Newest
+- Name: A to Z
+- Name: Z to A
+
+Search must support product names, product codes, and categories.
+
+## 11. PRODUCT DETAILS PAGE
+
+Create a premium product detail layout.
+
+Include:
+
+- Product image gallery
+- Image zoom
+- Fullscreen image preview
+- Product name
+- Product code
+- Price
+- MRP, if demo data provides it
+- Discount display, if applicable
+- Stock availability
+- Variant selector
+- Quantity selector
+- Add to Cart
+- Buy Now
+- Add to Wishlist
+- Product description
+- Technical specifications
+- Set contents
+- Delivery information
+- Return information
+- WhatsApp enquiry
+- Related products
+- Recently viewed products
+
+Technical specifications must be dynamically generated from catalogue data.
+
+Hide unknown specifications instead of inventing them.
+
+Variant selection must update the displayed price, stock, and selected product information.
+
+Disable purchase actions for unavailable variants.
+
+Do not display fake customer reviews or ratings.
+
+## 12. SHOPPING CART
+
+Create a complete shopping cart page and mini-cart drawer.
+
+Include:
+
+- Product image
+- Product name
+- Product code
+- Selected variant
+- Quantity controls
+- Unit price
+- Subtotal
+- Remove product
+- Move to wishlist
+- Coupon input
+- Shipping charge estimate
+- Tax summary where configured
+- Order total
+- Continue Shopping
+- Proceed to Checkout
+
+Ensure all totals recalculate correctly.
+
+Prevent quantities exceeding available stock.
+
+Preserve cart data after refreshing the page.
+
+## 13. CHECKOUT
+
+Create a professional multi-step checkout.
+
+Step 1: Customer information
+
+Step 2: Delivery address
+
+Step 3: Shipping method
+
+Step 4: Payment method
+
+Step 5: Review and place order
+
+Include:
+
+- Full name
+- Email
+- Mobile number
+- Address
+- City
+- State
+- PIN code
+- Country
+- Saved address selection
+- Billing address
+- Order summary
+- Coupon discount
+- Shipping charges
+- Tax summary
+- Final payable amount
+
+Payment options:
+
+- UPI
+- Credit and debit cards
+- Net banking
+- Cash on delivery
+
+All payment methods must be simulated.
+
+Do not collect real card numbers, CVV, banking credentials, or UPI PINs.
+
+Create a mock payment dialog with success, failure, and cancellation states.
+
+After successful checkout:
+
+- Generate a unique order ID.
+- Save the order.
+- Update stock.
+- Clear purchased cart items.
+- Display order confirmation.
+- Show the order in Admin and Employee panels.
+- Add a notification to the customer account.
+- Generate an invoice preview.
+
+Prevent duplicate order creation.
+
+## 14. CUSTOMER AUTHENTICATION
+
+Create:
+
+- Customer login
+- Customer registration
+- Forgot password
+- Reset password demonstration
+- Logout
+
+Include:
+
+- Email validation
+- Mobile number validation
+- Password visibility toggle
+- Form validation
+- Friendly error messages
+- Loading states
+
+Customers can browse products and see prices without signing in.
+
+Require customer login before final order placement.
+
+Authentication in this prototype is simulated and must not be presented as production-grade security.
+
+## 15. CUSTOMER ACCOUNT PANEL
+
+Create a dedicated responsive customer dashboard.
+
+Sidebar or account navigation:
+
+- Overview
+- My Orders
+- Track Order
+- Wishlist
+- Saved Addresses
+- Invoices
+- Returns and Cancellations
+- Notifications
+- My Profile
+- Change Password
+- Logout
+
+### Customer dashboard overview
+
+Display:
+
+- Welcome message
+- Total orders
+- Active orders
+- Delivered orders
+- Wishlist count
+- Recent orders
+- Recommended products
+
+### My Orders
+
+Display:
+
+- Order ID
+- Order date
+- Products
+- Total amount
+- Payment status
+- Order status
+- View details
+- Track order
+- Download invoice
+- Cancellation request
+- Return request
+
+### Order tracking
+
+Create a visual order timeline:
+
+- Order Placed
+- Confirmed
+- Processing
+- Packed
+- Dispatched
+- Out for Delivery
+- Delivered
+
+Include courier name, tracking number, and tracking link when available.
+
+All status updates must reflect changes made in the Employee or Admin Panel.
+
+### Returns and cancellations
+
+Allow customers to submit a simulated cancellation or return request with a reason.
+
+Show request status:
+
+- Requested
+- Under Review
+- Approved
+- Rejected
+- Completed
+
+Admin must be able to review these requests.
+
+## 16. ADMIN / OWNER PANEL
+
+Create a separate professional administration interface.
+
+Route prefix: /admin
+
+The Admin Panel must use a clean dashboard layout with a collapsible sidebar, top navigation, notifications, breadcrumbs, profile menu, and responsive mobile navigation.
+
+### Admin sidebar
+
+- Dashboard
+- Products
+- Categories
+- Collections
+- Inventory
+- Orders
+- Customers
+- Employees
+- Payments
+- Invoices
+- Shipping
+- Returns and Refunds
+- Discounts and Coupons
+- Reports
+- Website Management
+- Notifications
+- Settings
+- Logout
+
+### A. Admin dashboard
+
+Create KPI cards displaying:
+
+- Total revenue
+- Total orders
+- Total customers
+- Total products
+- Pending orders
+- Low-stock products
+- Out-of-stock products
+- Active employees
+
+Create:
+
+- Revenue trend chart
+- Orders trend chart
+- Sales by category chart
+- Order status distribution
+- Best-selling products
+- Recent orders table
+- Low-stock alerts
+- Recent activities
+
+Include date-range filters.
+
+Calculate dashboard metrics from shared demo data rather than hardcoding unrelated values.
+
+### B. Product management
+
+Create complete product CRUD functionality.
+
+Admin must be able to:
+
+- Add products
+- Edit products
+- Delete products with confirmation
+- Activate or deactivate products
+- Search products
+- Filter products
+- Manage product variants
+- Upload or preview product images
+- Manage product prices
+- Mark featured products
+- Mark new arrivals
+- Assign categories and collections
+
+Product form fields:
+
+- Product name
+- Product code / SKU
+- Category
+- Collection
+- Description
+- Material
+- Gauge
+- Diameter
+- Height
+- Weight
+- Capacity
+- Finish
+- Design
+- Number of pieces
+- Set contents
+- Size variants
+- MRP
+- Selling price
+- Stock quantity
+- Low-stock threshold
+- HSN code
+- GST rate
+- Minimum order quantity
+- Product images
+- Product status
+- Featured product status
+
+Allow optional fields to remain empty.
+
+Validate product codes for uniqueness.
+
+### C. Category and collection management
+
+Include:
+
+- Add category
+- Edit category
+- Delete category
+- Category image
+- Category description
+- Category status
+- Subcategories where applicable
+- Collection management
+- Product assignment
+
+Prevent deletion of categories containing products unless the products are reassigned.
+
+### D. Inventory management
+
+Display:
+
+- Product code
+- Product name
+- Variant
+- Available stock
+- Reserved stock, if implemented
+- Low-stock threshold
+- Stock status
+- Last updated
+
+Allow:
+
+- Stock addition
+- Stock reduction
+- Stock adjustment
+- Stock history
+- Low-stock filtering
+- Out-of-stock filtering
+
+Prevent negative inventory.
+
+Record the employee or admin responsible for stock changes.
+
+### E. Order management
+
+Create a searchable and filterable orders table.
+
+Include:
+
+- Order ID
+- Customer name
+- Order date
+- Product count
+- Order amount
+- Payment status
+- Order status
+- Assigned employee
+- View details
+
+Admin actions:
+
+- Confirm order
+- Assign employee
+- Update order status
+- Cancel order
+- View customer information
+- View payment details
+- Generate invoice
+- Update shipping information
+- Review returns
+- Record manual refund
+
+Implement valid order status transitions.
+
+### F. Employee management
+
+Admin must be able to:
+
+- Create employee accounts
+- Edit employee information
+- Activate or deactivate employees
+- Assign orders
+- Configure basic permissions
+- View employee activity
+
+Employee fields:
+
+- Employee ID
+- Full name
+- Email
+- Phone number
+- Designation
+- Account status
+- Permissions
+- Assigned orders
+
+Employee permissions must be enforced by the simulated application logic.
+
+### G. Customer management
+
+Include:
+
+- Customer list
+- Customer search
+- Customer details
+- Order history
+- Total spending
+- Account status
+- Saved address overview
+- Return request history
+
+Do not display customer passwords or sensitive payment credentials.
+
+### H. Payment management
+
+Display:
+
+- Transaction ID
+- Order ID
+- Payment method
+- Amount
+- Payment date
+- Payment status
+
+Payment statuses:
+
+- Pending
+- Paid
+- Failed
+- Refunded
+- COD Pending
+- COD Collected
+
+All payment records are simulated.
+
+### I. Invoice management
+
+Create a professional printable invoice design containing:
+
+- Original brand logo
+- Saroj Metal business name
+- Invoice number
+- Order number
+- Invoice date
+- Customer billing details
+- Product names
+- Product codes
+- Quantity
+- Unit price
+- Discount
+- Tax information where configured
+- Shipping charges
+- Grand total
+
+Include print and PDF export functionality where supported.
+
+Do not invent GST registration numbers or HSN codes.
+
+Mark invoices as demonstration invoices until actual business and tax details are configured.
+
+### J. Shipping management
+
+Include:
+
+- Shipping charges configuration
+- Courier name
+- Tracking number
+- Tracking URL
+- Dispatch date
+- Estimated delivery date
+- Delivery status
+
+Use manual courier information.
+
+Do not integrate a real courier API in this demo.
+
+### K. Returns and refunds
+
+Create:
+
+- Return request list
+- Cancellation request list
+- Customer reason
+- Order details
+- Approve request
+- Reject request
+- Refund status
+- Restock decision
+- Admin notes
+
+Prevent duplicate refunds or duplicate stock restoration.
+
+### L. Discounts and coupons
+
+Allow admin to create:
+
+- Percentage discount
+- Fixed amount discount
+- Coupon code
+- Minimum order value
+- Maximum discount
+- Expiry date
+- Usage limit
+- Active or inactive status
+
+Apply valid coupons at checkout.
+
+### M. Reports
+
+Create basic reports for:
+
+- Daily sales
+- Monthly sales
+- Order status
+- Product sales
+- Category performance
+- Inventory
+- Low-stock products
+
+Include date filters and CSV export.
+
+### N. Website management
+
+Allow admin to manage:
+
+- Homepage banners
+- Hero slides
+- Featured products
+- New arrivals
+- Featured categories
+- Announcement bar
+- Brand introduction
+- Contact information
+- Social media links
+- Policy content
+
+Changes should reflect on the customer storefront.
+
+### O. Settings
+
+Include:
+
+- Business information
+- Store information
+- Logo preview
+- Currency
+- GST configuration
+- Shipping settings
+- Payment method configuration
+- COD settings
+- Notification settings
+- Low-stock threshold
+- Account settings
+
+Use placeholders for missing official business information.
+
+## 17. EMPLOYEE PANEL
+
+Create a separate operations-focused dashboard.
+
+Route prefix: /employee
+
+The Employee Panel should share the visual design system of the Admin Panel but have a simplified interface.
+
+### Employee sidebar
+
+- Dashboard
+- Assigned Orders
+- Order Processing
+- Packing
+- Dispatch
+- Products
+- Inventory
+- Invoices
+- Return Requests
+- Notifications
+- My Profile
+- Logout
+
+### A. Employee dashboard
+
+Display:
+
+- Assigned orders
+- Pending orders
+- Orders to pack
+- Orders ready for dispatch
+- Completed orders
+- Low-stock products
+- Recent activities
+
+### B. Assigned orders
+
+Employees can:
+
+- View assigned orders
+- Search orders
+- Filter orders by status
+- View order details
+- View necessary customer delivery information
+- Process assigned orders
+
+### C. Order processing
+
+Allow employees to update permitted statuses:
+
+- Confirmed
+- Processing
+- Packed
+- Dispatched
+- Out for Delivery
+- Delivered
+
+Respect admin permissions and valid status transitions.
+
+### D. Packing management
+
+Create a packing checklist containing:
+
+- Product name
+- Product code
+- Selected variant
+- Required quantity
+- Item verification
+- Packing completion
+
+Allow the employee to mark the order as packed only after required items are verified.
+
+### E. Dispatch management
+
+Include:
+
+- Courier name
+- Tracking number
+- Tracking URL
+- Dispatch date
+- Dispatch notes
+
+After dispatch, update the customer's order tracking timeline.
+
+### F. Inventory
+
+Allow authorized employees to:
+
+- View products
+- View available stock
+- Update stock
+- Record stock adjustment reasons
+- View low-stock alerts
+
+Employees must not change selling prices.
+
+### G. Invoices
+
+Allow employees to:
+
+- View invoices
+- Print invoices
+- Download invoices
+
+Employees cannot change tax settings or official invoice configuration.
+
+### H. Returns
+
+Allow employees to:
+
+- View relevant return requests
+- Record received items
+- Forward requests to admin
+- Update permitted operational notes
+
+Only admin can approve refunds.
+
+### I. Employee profile
+
+Include:
+
+- Personal information
+- Employee ID
+- Designation
+- Assigned permissions
+- Password change demonstration
+- Logout
+
+## 18. ROLE-BASED ACCESS CONTROL
+
+Admin:
+
+- Full product management
+- Full price management
+- Full inventory management
+- Full order management
+- Employee management
+- Customer management
+- Sales and revenue reports
+- Payment settings
+- Website settings
+- Return and refund approval
+
+Employee:
+
+- View products
+- Update inventory if permitted
+- View assigned orders
+- Process assigned orders
+- Packing and dispatch
+- View and print invoices
+- Limited customer delivery information
+- Return handling without refund approval
+
+Customer:
+
+- Browse products
+- View public prices
+- Manage personal profile
+- Manage personal cart
+- Manage personal wishlist
+- Place orders
+- Track personal orders
+- View personal invoices
+- Submit personal return requests
+
+Customers must not see another customer's account information.
+
+Employees must not access:
+
+- Revenue reports
+- Selling price modification
+- Employee account management
+- Business settings
+- Payment configuration
+- Refund approval
+- Admin-only pages
+
+Create simulated protected routes and unauthorized-access pages.
+
+Do not rely only on hiding navigation links.
+
+## 19. DEMO LOGIN AND ROLE SWITCHING
+
+Create a dedicated demo access page for easy presentation.
+
+Route: /demo
+
+Provide three attractive role-selection cards:
+
+- Explore Customer Website
+- Open Admin Dashboard
+- Open Employee Dashboard
+
+Provide sample login accounts:
+
+Admin:
+
+Email: admin@demo.example
+
+Password: AdminDemo123!
+
+Employee:
+
+Email: employee@demo.example
+
+Password: EmployeeDemo123!
+
+Customer:
+
+Email: customer@demo.example
+
+Password: CustomerDemo123!
+
+These are public demonstration credentials, not real business accounts.
+
+Add a one-click demo login option for each role.
+
+Include a clearly labelled demo mode indicator.
+
+Add a reset-demo-data option with confirmation.
+
+Keep demo access separate from the premium public storefront navigation.
+
+## 20. COMPLETE ORDER WORKFLOW
+
+Implement this interconnected workflow:
+
+1. Customer browses products.
+2. Customer selects a product variant.
+3. Customer adds the product to cart.
+4. Customer signs in.
+5. Customer enters delivery information.
+6. Customer selects a payment method.
+7. Customer completes simulated checkout.
+8. Order is created.
+9. Stock is updated exactly once.
+10. Order appears in Admin Panel.
+11. Admin confirms and assigns the order.
+12. Assigned employee receives the order.
+13. Employee processes the order.
+14. Employee verifies the packing checklist.
+15. Employee marks the order as packed.
+16. Employee enters courier and tracking details.
+17. Employee marks the order as dispatched.
+18. Customer sees updated tracking information.
+19. Order is marked as delivered.
+20. Customer can access the invoice and submit an eligible return request.
+
+All three panels must remain synchronized.
+
+Handle cancellation, failed payment, and return scenarios without corrupting stock or creating duplicate records.
+
+## 21. NOTIFICATIONS
+
+Create an in-app notification system.
+
+Customer notifications:
+
+- Order placed
+- Order confirmed
+- Order packed
+- Order dispatched
+- Order delivered
+- Return request updated
+
+Admin notifications:
+
+- New order
+- Low stock
+- Out of stock
+- New return request
+- Employee activity
+
+Employee notifications:
+
+- New assigned order
+- Order status update
+- Packing reminder
+- Inventory alert
+
+Include:
+
+- Notification badge
+- Notification dropdown
+- Read and unread states
+- Mark all as read
+- Notification history
+
+Simulate email notifications through an internal notification log.
+
+Do not send real emails or WhatsApp messages automatically.
+
+## 22. WHATSAPP AND CHATBOT
+
+Add a floating WhatsApp support button.
+
+The actual WhatsApp business number has not been supplied.
+
+Make the number configurable from Admin Settings.
+
+Until configured, display a clear demo interaction instead of opening an invalid phone number.
+
+Create a basic rule-based chatbot with predefined questions:
+
+- How can I place an order?
+- How can I track my order?
+- What products are available?
+- What payment methods are supported?
+- How can I request a return?
+- How can I contact customer support?
+
+Do not require paid AI APIs.
+
+## 23. ADDITIONAL WEBSITE PAGES
+
+Create complete responsive pages for:
+
+- About Us
+- Contact Us
+- Product Catalogue
+- Frequently Asked Questions
+- Privacy Policy
+- Terms and Conditions
+- Shipping Policy
+- Return and Refund Policy
+- Order Confirmation
+- Unauthorized Access
+- 404 Not Found
+
+Policy pages must be labelled as draft demonstration content until approved by the business owner.
+
+The contact form must have working validation and simulated submission.
+
+Do not invent a phone number, email address, or exact office address.
+
+## 24. RESPONSIVE DESIGN
+
+The entire application must work properly on:
+
+- 320px mobile
+- 375px mobile
+- 390px mobile
+- 768px tablet
+- 1024px laptop
+- 1440px desktop
+- 1920px large desktop
+
+Customer website:
+
+- Responsive product grids
+- Mobile navigation drawer
+- Mobile filter drawer
+- Touch-friendly buttons
+- Responsive product gallery
+- Mobile-friendly checkout
+- Sticky mobile Add to Cart where appropriate
+
+Admin and Employee panels:
+
+- Collapsible sidebar
+- Mobile sidebar drawer
+- Responsive dashboard cards
+- Responsive charts
+- Scrollable tables where necessary
+- Mobile-friendly forms
+- Accessible dialogs
+
+No unintended horizontal scrolling.
+
+No overflowing images or text.
+
+## 25. ANIMATIONS AND MICRO-INTERACTIONS
+
+Create premium, smooth, subtle animations.
+
+Include:
+
+- Hero text reveal
+- Smooth hero slider transitions
+- Section entrance animations
+- Product card hover effects
+- Product image zoom
+- Button hover transitions
+- Wishlist animation
+- Add-to-cart feedback
+- Cart drawer transitions
+- Sidebar transitions
+- Modal transitions
+- Dashboard counter animations
+- Skeleton loading states
+- Toast notifications
+- Smooth page transitions where appropriate
+
+Respect reduced-motion preferences.
+
+Do not use excessive animations that reduce performance or interfere with shopping.
+
+## 26. SHARED DEMO DATA STRUCTURE
+
+Create structured mock data for:
+
+- Products
+- Product variants
+- Categories
+- Collections
+- Customers
+- Employees
+- Orders
+- Order items
+- Payments
+- Invoices
+- Inventory transactions
+- Coupons
+- Return requests
+- Notifications
+- Website banners
+- Business settings
+- Activity logs
+
+Use unique IDs and consistent relationships.
+
+Initialize the product database with all 43 catalogue entries.
+
+Create a small, realistic set of fictional customer, employee, order, and transaction records for dashboard demonstrations.
+
+Clearly distinguish actual catalogue information from simulated business data.
+
+Persist application state using LocalStorage.
+
+Use a versioned seed-data system so refreshing the application does not overwrite existing demo changes.
+
+## 27. REQUIRED APPLICATION ROUTES
+
+Customer routes:
+
+- /
+- /shop
+- /collections
+- /collections/:slug
+- /product/:slug
+- /new-arrivals
+- /search
+- /cart
+- /checkout
+- /order-success/:id
+- /login
+- /register
+- /forgot-password
+- /account
+- /account/orders
+- /account/orders/:id
+- /account/wishlist
+- /account/addresses
+- /account/invoices
+- /account/returns
+- /account/notifications
+- /account/profile
+- /about
+- /contact
+- /catalogue
+- /faq
+- /privacy-policy
+- /terms
+- /shipping-policy
+- /return-policy
+
+Admin routes:
+
+- /admin/login
+- /admin/dashboard
+- /admin/products
+- /admin/products/new
+- /admin/products/:id/edit
+- /admin/categories
+- /admin/collections
+- /admin/inventory
+- /admin/orders
+- /admin/orders/:id
+- /admin/customers
+- /admin/employees
+- /admin/payments
+- /admin/invoices
+- /admin/shipping
+- /admin/returns
+- /admin/coupons
+- /admin/reports
+- /admin/website
+- /admin/notifications
+- /admin/settings
+
+Employee routes:
+
+- /employee/login
+- /employee/dashboard
+- /employee/orders
+- /employee/orders/:id
+- /employee/packing
+- /employee/dispatch
+- /employee/products
+- /employee/inventory
+- /employee/invoices
+- /employee/returns
+- /employee/notifications
+- /employee/profile
+
+Additional routes:
+
+- /demo
+- /unauthorized
+- 404 fallback
+
+Ensure all navigation links lead to implemented pages.
+
+## 28. REUSABLE COMPONENTS
+
+Create reusable components for:
+
+- Header
+- Footer
+- Mega menu
+- Mobile navigation
+- Product card
+- Product gallery
+- Category card
+- Search overlay
+- Filter drawer
+- Cart drawer
+- Quantity selector
+- Price display
+- Breadcrumbs
+- Buttons
+- Form inputs
+- Dropdowns
+- Dialogs
+- Confirmation modals
+- Toast notifications
+- Empty states
+- Loading skeletons
+- Dashboard layout
+- Dashboard sidebar
+- KPI cards
+- Charts
+- Data tables
+- Pagination
+- Status badges
+- Order timeline
+- Invoice template
+- Notification panel
+- Protected routes
+
+Maintain consistent styling and behaviour throughout the application.
+
+## 29. SEO, ACCESSIBILITY AND PERFORMANCE
+
+Include:
+
+- Semantic HTML
+- Page-specific titles
+- Meta descriptions
+- Descriptive image alt text
+- Accessible form labels
+- Keyboard navigation
+- Visible focus states
+- Accessible dialogs
+- Optimized images
+- Lazy loading
+- Efficient component rendering
+- Responsive image sizing
+- Reduced-motion support
+- Clean URL structure
+
+Do not sacrifice functionality for visual effects.
+
+Avoid unnecessary dependencies and large animation libraries when simpler CSS can achieve the same result.
+
+## 30. PRODUCTION MIGRATION READINESS
+
+Although this is a demo, organize the code so the future production version can integrate:
+
+- Next.js or a compatible production frontend
+- Secure backend API
+- MongoDB or another suitable database
+- Secure session-based authentication
+- Password hashing
+- Server-side role-based authorization
+- Razorpay payment gateway
+- Cloud image storage
+- Email notifications
+- Production invoice generation
+- Database backups
+- Commercial hosting
+
+Do not implement live integrations during the demonstration stage.
+
+Do not store real passwords, personal information, or payment credentials in LocalStorage.
+
+## 31. FEATURES TO EXCLUDE FROM PHASE 1
+
+Do not add:
+
+- Wholesale dealer panel
+- Multi-vendor marketplace
+- Fourth user role or panel
+- Multiple warehouse management
+- Native Android or iOS application
+- Tally integration
+- Automated courier API
+- Automated WhatsApp Business API
+- Real AI chatbot
+- Advanced ERP system
+- Subscription-based shopping
+- International currency management
+- Enterprise analytics
+
+Keep the application aligned with the approved retail e-commerce scope.
+
+## 32. QUALITY ASSURANCE
+
+Before declaring the application complete, verify the following:
+
+### Catalogue verification
+
+- All 43 product entries exist.
+- Product codes are unique.
+- Product names match the catalogue.
+- Product images match the correct product.
+- Catalogue specifications are accurate.
+- Missing specifications are not invented.
+- Demo prices are clearly identified.
+
+### Customer verification
+
+- Product search works.
+- Filters work.
+- Sorting works.
+- Product variants work.
+- Wishlist works.
+- Cart works.
+- Coupons work.
+- Checkout works.
+- Simulated payment works.
+- Order confirmation works.
+- Customer order tracking works.
+
+### Admin verification
+
+- Dashboard metrics update.
+- Product CRUD works.
+- Product price updates reflect on the storefront.
+- Category management works.
+- Inventory management works.
+- Order management works.
+- Employee management works.
+- Order assignment works.
+- Return approval works.
+- Website settings update the storefront.
+
+### Employee verification
+
+- Employee login works.
+- Assigned orders appear.
+- Packing checklist works.
+- Dispatch management works.
+- Inventory updates work.
+- Unauthorized actions are blocked.
+- Customer tracking reflects employee updates.
+
+### Shared data verification
+
+- Changes survive page refresh.
+- All three panels share the same data.
+- Orders are not duplicated.
+- Inventory does not become negative.
+- Cancellation restores stock correctly when applicable.
+- Failed payments do not create completed orders.
+- Refunds are not duplicated.
+
+### Design verification
+
+- No broken navigation links.
+- No empty unfinished pages.
+- No unnecessary placeholder text.
+- No broken images without fallback.
+- No console errors.
+- No unintended horizontal overflow.
+- All forms have validation.
+- All important actions provide feedback.
+- All pages work on mobile and desktop.
+
+## 33. FINAL DELIVERY REQUIREMENTS
+
+Generate the complete working application.
+
+Provide:
+
+1. Fully functional customer storefront.
+2. Complete customer account panel.
+3. Complete Admin Panel.
+4. Complete Employee Panel.
+5. Original logo integration.
+6. Complete 43-product catalogue.
+7. Original catalogue product images where extraction is supported.
+8. Functional shared demo database.
+9. Working role-based navigation.
+10. Simulated authentication.
+11. Complete shopping and order workflow.
+12. Simulated payment system.
+13. Inventory management.
+14. Employee order processing.
+15. Printable invoice design.
+16. Responsive layouts.
+17. Professional animations.
+18. Demo access page.
+19. Reusable source code.
+20. README with setup instructions and demo credentials.
+
+Include a short implementation report identifying:
+
+- Completed features
+- Simulated features
+- Missing business information
+- Catalogue fields requiring verification
+- Product images requiring manual extraction
+- Any environment limitations
+- Features requiring production backend integration
+
+## 34. FINAL EXECUTION INSTRUCTION
+
+Do not stop after creating the homepage.
+
+Do not provide only a design proposal.
+
+Do not leave the Admin or Employee Panel incomplete.
+
+Do not create non-functional buttons merely for visual appearance.
+
+Do not use unrelated fictional products when the original catalogue is available.
+
+Do not ask unnecessary questions about already provided requirements.
+
+Use the uploaded logo and product catalogue as the primary reference.
+
+Build the application in logical internal stages, but deliver one complete integrated project.
+
+Prioritize complete functionality, visual consistency, accurate catalogue data, and responsive design.
+
+If a requested feature cannot be implemented in the preview environment, provide a clearly labelled simulation or explain the limitation instead of falsely claiming that it works.
+
+The final result must look like a professionally designed premium e-commerce platform ready for a business-owner demonstration.
+
+Start building the complete application now.

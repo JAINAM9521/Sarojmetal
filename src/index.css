@@ -1,0 +1,70 @@
+@import "tailwindcss";
+
+:root {
+  --brand-red: #E50012;
+  --brand-red-hover: #C80010;
+  --brand-gold: #C9A34E;
+  --brand-gold-deep: #A38139;
+  --bg-ivory: #FAF8F3;
+  --bg-white: #FFFFFF;
+  --text-charcoal: #171717;
+  --text-secondary: #737373;
+  --border-warm: #E8E4DC;
+  --status-success: #15803D;
+  --status-warning: #D97706;
+  --status-error: #DC2626;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: 'Manrope', -apple-system, BlinkMacSystemFont, sans-serif;
+    color: var(--text-charcoal);
+    background-color: var(--bg-ivory);
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: 'Playfair Display', Georgia, serif;
+  }
+
+  .font-sans-ui {
+    font-family: 'Manrope', -apple-system, BlinkMacSystemFont, sans-serif;
+  }
+
+  .font-mono-num {
+    font-family: 'JetBrains Mono', monospace;
+    font-variant-numeric: tabular-nums;
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+/* Reduced motion support */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Print styles for Invoice preview */
+@media print {
+  body {
+    background: #FFFFFF !important;
+    color: #000000 !important;
+  }
+  .no-print {
+    display: none !important;
+  }
+  .print-only-area {
+    box-shadow: none !important;
+    border: none !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    width: 100% !important;
+  }
+}
